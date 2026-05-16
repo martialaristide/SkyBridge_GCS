@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SkyBridge GCS</string>
+    <string name="app_slogan">Un pont unique entre vous et tous vos drones</string>
+    
+    <!-- Permissions -->
+    <string name="permission_title">Permissions Requises</string>
+    <string name="permission_description">SkyBridge GCS nécessite l\'accès à plusieurs fonctionnalités de votre appareil pour fonctionner correctement.</string>
+    <string name="permission_location">Localisation</string>
+    <string name="permission_location_desc">Nécessaire pour afficher la position du drone sur la carte</string>
+    <string name="permission_camera">Caméra</string>
+    <string name="permission_camera_desc">Nécessaire pour capturer des photos et vidéos</string>
+    <string name="permission_storage">Stockage</string>
+    <string name="permission_storage_desc">Nécessaire pour enregistrer les médias</string>
+    <string name="permission_network">Réseau</string>
+    <string name="permission_network_desc">Nécessaire pour la connexion au drone</string>
+    <string name="permission_grant">Accorder les Permissions</string>
+    
+    <!-- Connection -->
+    <string name="connection_dji">DJI</string>
+    <string name="connection_mavlink">MAVLink</string>
+    <string name="connection_connecting">Connexion en cours…</string>
+    <string name="connection_connected">Connecté</string>
+    <string name="connection_disconnected">Déconnecté</string>
+    <string name="connection_error">Erreur de connexion</string>
+    
+    <!-- Telemetry -->
+    <string name="telemetry_battery">Batterie</string>
+    <string name="telemetry_gps">GPS</string>
+    <string name="telemetry_altitude">Altitude</string>
+    <string name="telemetry_speed">Vitesse</string>
+    <string name="telemetry_heading">Cap</string>
+    <string name="telemetry_flight_mode">Mode de vol</string>
+    
+    <!-- Flight Modes -->
+    <string name="flight_mode_p">Mode P</string>
+    <string name="flight_mode_a">Mode A</string>
+    <string name="flight_mode_s">Mode S</string>
+    <string name="flight_mode_manual">Manuel</string>
+    <string name="flight_mode_auto">Auto</string>
+    <string name="flight_mode_waypoint">Waypoint</string>
+    
+    <!-- Controls -->
+    <string name="control_take_photo">Prendre Photo</string>
+    <string name="control_start_record">Démarrer Enregistrement</string>
+    <string name="control_stop_record">Arrêter Enregistrement</string>
+    <string name="control_takeoff">Décoller</string>
+    <string name="control_land">Atterrir</string>
+    <string name="control_return_home">Retour Maison</string>
+    <string name="control_emergency_stop">Arrêt Urgence</string>
+    
+    <!-- Mission -->
+    <string name="mission_upload">Télécharger Mission</string>
+    <string name="mission_start">Démarrer Mission</string>
+    <string name="mission_pause">Pause</string>
+    <string name="mission_resume">Reprendre</string>
+    <string name="mission_stop">Arrêter Mission</string>
+    <string name="mission_progress">Progression</string>
+    <string name="mission_waypoint">Waypoint %1$d</string>
+    <string name="mission_add_waypoint">Ajouter Waypoint</string>
+    <string name="mission_clear">Effacer Mission</string>
+    
+    <!-- Map -->
+    <string name="map_center_drone">Centrer sur le Drone</string>
+    <string name="map_center_home">Centrer sur le Home</string>
+    <string name="map_satellite">Satellite</string>
+    <string name="map_terrain">Terrain</string>
+    
+    <!-- Errors -->
+    <string name="error_connection_failed">Échec de connexion au drone</string>
+    <string name="error_sdk_not_initialized">SDK DJI non initialisé</string>
+    <string name="error_permission_denied">Permission refusée</string>
+    <string name="error_network_unavailable">Réseau indisponible</string>
+    <string name="error_unknown">Erreur inconnue</string>
+    
+    <!-- Actions -->
+    <string name="action_retry">Réessayer</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_confirm">Confirmer</string>
+    <string name="action_settings">Paramètres</string>
+    <string name="action_about">À propos</string>
+</resources>

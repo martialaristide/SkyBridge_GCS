@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background circle -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"/>
+    <!-- Drone icon -->
+    <path
+        android:fillColor="#080C10"
+        android:pathData="M54,40 L58,50 L68,50 L60,56 L63,66 L54,60 L45,66 L48,56 L40,50 L50,50 Z"/>
+    <!-- Connection lines -->
+    <path
+        android:strokeColor="#080C10"
+        android:strokeWidth="2"
+        android:pathData="M54,54 L54,40"/>
+    <path
+        android:strokeColor="#080C10"
+        android:strokeWidth="2"
+        android:pathData="M54,54 L68,50"/>
+    <path
+        android:strokeColor="#080C10"
+        android:strokeWidth="2"
+        android:pathData="M54,54 L40,50"/>
+</vector>

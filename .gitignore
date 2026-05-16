@@ -1,0 +1,23 @@
+﻿# Build
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+
+# Local config
+local.properties
+*.keystore
+*.jks
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Kotlin/Java
+*.class
+
+# NDK
+obj/

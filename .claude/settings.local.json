@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cmd /c \"for %f in \\(`\"c:\\\\Users\\\\MARTIAL ARISTIDE\\\\Documents\\\\AndroidProjects\\\\SkyBridge_GCS\\\\app\\\\build\\\\outputs\\\\apk\\\\dev\\\\debug\\\\app-dev-debug.apk`\"\\) do echo Taille: %~zf octets\")"
+    ]
+  }
+}

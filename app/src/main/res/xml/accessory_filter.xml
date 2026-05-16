@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- USB Accessory Filter for RC-N1 Remote Controller -->
+    <usb-accessory manufacturer="DJI"
+        model="RC-N1"
+        description="DJI RC-N1 Remote Controller" />
+</resources>

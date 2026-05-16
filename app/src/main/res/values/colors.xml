@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#4FC3F7</color>
+    <color name="primary_variant">#29B6F6</color>
+    <color name="on_primary">#000000</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary">#FF6B35</color>
+    <color name="secondary_variant">#E55A2B</color>
+    <color name="on_secondary">#000000</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#080C10</color>
+    <color name="surface">#0F1923</color>
+    <color name="on_background">#FFFFFF</color>
+    <color name="on_surface">#FFFFFF</color>
+    
+    <!-- Error Colors -->
+    <color name="error">#CF6679</color>
+    <color name="on_error">#000000</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FFC107</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- Connection Status -->
+    <color name="connected">#4CAF50</color>
+    <color name="connecting">#FFC107</color>
+    <color name="disconnected">#F44336</color>
+    
+    <!-- Telemetry Colors -->
+    <color name="battery_high">#4CAF50</color>
+    <color name="battery_medium">#FFC107</color>
+    <color name="battery_low">#F44336</color>
+    
+    <!-- Map Colors -->
+    <color name="map_waypoint">#FF6B35</color>
+    <color name="map_home">#4FC3F7</color>
+    <color name="map_path">#FF9800</color>
+    <color name="map_drone">#4CAF50</color>
+    
+    <!-- Joystick Colors -->
+    <color name="joystick_background">#1A1A1A</color>
+    <color name="joystick_thumb">#4FC3F7</color>
+    <color name="joystick_border">#333333</color>
+    
+    <!-- Video Feed -->
+    <color name="video_rec">#F44336</color>
+    <color name="video_overlay">#80000000</color>
+</resources>
